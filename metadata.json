@@ -1,0 +1,6 @@
+{
+  "name": "Dubify AI",
+  "description": "AI Video and Web Content Language Translator with live dubbed voice, synced subtitles, and offline Watch Later library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
